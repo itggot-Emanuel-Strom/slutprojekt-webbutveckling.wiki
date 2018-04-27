@@ -6,7 +6,7 @@ Idag har jag börjat med min sida och lagt till alla filer jag kommer behöva, s
 ## Vad har gått bra? 
 Det var relativt smärtfritt, under hela lektionen var det bara vid ett tillfälle som jag inte kom överens med CSS och det löste sig ganska fort. Jag lärde mig också hur SCSS fungerar.
 
-## Vad har gått mindre bra?¨
+## Vad har gått mindre bra?
 Jag hade velat hinna att göra mer på huvudsidan än vad jag hann med.
 
 ## Vad ska jag göra nästa gång?
