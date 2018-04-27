@@ -1,7 +1,21 @@
+# 2018-04-27
+
+## Vad har jag gjort idag?
+Idag har jag börjat med min sida och lagt till alla filer jag kommer behöva, samt lärt mig hur SCSS fungerar.
+
+## Vad har gått bra? 
+Det var relativt smärtfritt, under hela lektionen var det bara vid ett tillfälle som jag inte kom överens med CSS och det löste sig ganska fort. Jag lärde mig också hur SCSS fungerar.
+
+## Vad har gått mindre bra?¨
+Jag hade velat hinna att göra mer på huvudsidan än vad jag hann med.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med sidan, samt försöka börja bearbeta min bild i photoshop.
+
 # 2018-04-20
 
 ## Vad har jag gjort idag?
-Idag har jag gjort klart min planering och skapat alla mappar och filer som behövs för projektet.
+Idag har jag gjort klart min planering och skapat alla mappar som behövs för projektet.
 
 ## Vad har gått bra?
 Jag lyckades göra klart hela planeringen vilket jag inte trodde att jag skulle hinna.
