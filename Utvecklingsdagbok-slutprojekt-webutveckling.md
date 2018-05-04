@@ -1,3 +1,17 @@
+# 2018-05-05
+
+## Vad har jag gjort idag?
+Idag har jag lyckats skapa en fungerande hamburgermeny samt att jag har gjort största delen av den första sidan.
+
+## Vad har gått bra?
+Jag lyckades få Javascriptet att fungera.
+
+## Vad har gått mindre bra?
+Det tog väldigt lång tid att förstå hur det fungerar så jag arbetade inte så tidseffektivt.
+
+## Vad ska jag göra nästa gång? 
+Nästa gång ska jag fokusera på att få min fungerande hamburgermeny att se bra ut också.
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
