@@ -1,3 +1,17 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+Idag har jag mer eller mindre färdigställt hela headern. Detta innefattar fixa till min meny, titel samt photoshoppa en logga. Jag är dock inte riktigt nöjd med de nuvarande färgerna. Jag har även börjat med att göra den andra av 3 sidor men kom inte så långt.
+
+## Vad har gått bra? 
+Det jag gjorde i photoshopp gick mycket snabbare och smidigare än förväntat, jag lyckades även lösa alla CSS relaterade problem utan hjälp.
+
+## Vad har gått mindre bra?
+Jag upplever att det går för långsamt framåt och då blir jag stressad och då går det ännu sämre.
+
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta att göra färdigt den andra sidan också. Jag vill även ha en bild på första sidan som jag ska försöka fixa.
+
 # 2018-05-05
 
 ## Vad har jag gjort idag?
