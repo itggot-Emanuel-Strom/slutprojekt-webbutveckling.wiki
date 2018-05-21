@@ -1,3 +1,18 @@
+# 2018-05-21
+
+## Vad har jag gjort idag?
+
+## Jag har mer eller mindre gjort färdigt den andra av 3 sidor samt lite photoshop.
+
+## Vad har gått bra?
+Hela processen har gått relativt smärtfritt och snabbt. Jag känner att jag har fått saker gjort vilket är gött.
+
+## Vad kunde gått bättre?
+Jag är fortfarande inte riktigt säker på vissa detaljer som jag skjutit på sedan början och som börjar bli alltmer relevanta t ex färger.
+
+## Vad ska jag göra nästa gång?
+Nästa gång skall jag fortsätta med den tredje och sista sidan samt optimera och fixa småsaker som alltid.
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
