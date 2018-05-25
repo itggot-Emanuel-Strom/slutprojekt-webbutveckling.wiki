@@ -1,8 +1,19 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+Jag har gjort färdigt sidan i grundform.
+
+## Vad har gått bra?
+Den fungerar.
+
+## Vad kunde gått bättre?
+Jag lyckades inte få spritesheets att fungera och jag är inte nöjd med min photoshoppad bild efter att jag la på fler lager med photografiska bilder.
+
 # 2018-05-21
 
 ## Vad har jag gjort idag?
 
-## Jag har mer eller mindre gjort färdigt den andra av 3 sidor samt lite photoshop.
+Jag har mer eller mindre gjort färdigt den andra av 3 sidor samt lite photoshop.
 
 ## Vad har gått bra?
 Hela processen har gått relativt smärtfritt och snabbt. Jag känner att jag har fått saker gjort vilket är gött.
